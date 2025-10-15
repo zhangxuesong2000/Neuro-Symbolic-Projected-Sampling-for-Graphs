@@ -1273,23 +1273,23 @@ class SpectreSamplingMetrics(nn.Module):
             for graph in graphs:
                 A = graph.E.cpu().numpy()
                 adjacency_matrices.append(A)
-                # nx_graph = nx.from_numpy_array(A)
-                # networkx_graphs.append(nx_graph)
-        if "tree" in self.metrics_list:
-            adjacency_matrices_new = parallel_refine(adjacency_matrices, 'tree')
-            for A in adjacency_matrices_new:
                 nx_graph = nx.from_numpy_array(A)
                 networkx_graphs.append(nx_graph)
-        if "lobster" in self.metrics_list:
-            adjacency_matrices_new = parallel_refine(adjacency_matrices, 'lobster')
-            for A in adjacency_matrices_new:
-                nx_graph = nx.from_numpy_array(A)
-                networkx_graphs.append(nx_graph)
-        if "planar" in self.metrics_list:
-            adjacency_matrices_new = parallel_refine(adjacency_matrices, 'planar')
-            for A in adjacency_matrices_new:
-                nx_graph = nx.from_numpy_array(A)
-                networkx_graphs.append(nx_graph)
+        # if "tree" in self.metrics_list:
+        #     adjacency_matrices_new = parallel_refine(adjacency_matrices, 'tree')
+        #     for A in adjacency_matrices_new:
+        #         nx_graph = nx.from_numpy_array(A)
+        #         networkx_graphs.append(nx_graph)
+        # if "lobster" in self.metrics_list:
+        #     adjacency_matrices_new = parallel_refine(adjacency_matrices, 'lobster')
+        #     for A in adjacency_matrices_new:
+        #         nx_graph = nx.from_numpy_array(A)
+        #         networkx_graphs.append(nx_graph)
+        # if "planar" in self.metrics_list:
+        #     adjacency_matrices_new = parallel_refine(adjacency_matrices, 'planar')
+        #     for A in adjacency_matrices_new:
+        #         nx_graph = nx.from_numpy_array(A)
+        #         networkx_graphs.append(nx_graph)
 
         np.savez("generated_adjs.npz", *adjacency_matrices)
 

@@ -495,14 +495,14 @@ class TLSSamplingMetrics(SpectreSamplingMetrics):
                 generated_cell_graphs.append(cell_graph)
         
         generated_cell_graphs_refine = []
-        for _, cell_graph in enumerate(generated_cell_graphs):
-            cell_graph_temp = refine_tls(cell_graph, tls_type=self.tls_type, a_max=self.a_max)
-            if cell_graph_temp is not None:
-                generated_cell_graphs_refine.append(copy.deepcopy(cell_graph_temp))
-            else:
-                generated_cell_graphs_refine.append(copy.deepcopy(cell_graph))
-        if len(generated_cell_graphs_refine) == 0:
-            generated_cell_graphs_refine = generated_cell_graphs
+        # for _, cell_graph in enumerate(generated_cell_graphs):
+        #     cell_graph_temp = refine_tls(cell_graph, tls_type=self.tls_type, a_max=self.a_max)
+        #     if cell_graph_temp is not None:
+        #         generated_cell_graphs_refine.append(copy.deepcopy(cell_graph_temp))
+        #     else:
+        #         generated_cell_graphs_refine.append(copy.deepcopy(cell_graph))
+        # if len(generated_cell_graphs_refine) == 0:
+        #     generated_cell_graphs_refine = generated_cell_graphs
 
         # TLS features
         if local_rank == 0:

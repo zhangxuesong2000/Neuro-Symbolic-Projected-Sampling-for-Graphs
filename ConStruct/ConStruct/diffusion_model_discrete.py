@@ -658,7 +658,7 @@ class DiscreteDenoisingDiffusion(pl.LightningModule):
             # Planarity preserving
             if self.cfg.model.rev_proj:
                 rev_projector.project(z_s)
-            if s_int < self.cfg.model.later_step:
+            if (not self.cfg.model.train) and (s_int < self.cfg.model.later_step):
                 E_new, d_t = smt_project(z_s, 'planar', node_mask=z_s.node_mask)
                 z_s.E = E_new
             z_t = z_s

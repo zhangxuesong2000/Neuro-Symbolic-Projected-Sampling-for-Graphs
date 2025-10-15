@@ -132,15 +132,16 @@ def main(args, iter):
 
 if __name__ == '__main__':
     from argparse import ArgumentParser
-    start = time.perf_counter()
     parser = ArgumentParser()
     parser.add_argument("--config_file", type=str, default='configs/LayerDAG/latent_preferential.yaml')
     parser.add_argument("--num_threads", type=int, default=16)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--rho", type=float, default=0.5)
-    parser.add_argument("--iter", type=float, default=1)
+    parser.add_argument("--iter", type=int, default=10)
     args = parser.parse_args()
     print("start generating smt data")
-    main(args, args.iter)
-    end = time.perf_counter()
-    print(f'use time: {end - start:.2f}s for generate data')
+    for i in range(int(args.iter)):
+        start = time.perf_counter()
+        main(args, i)
+        end = time.perf_counter()
+        print(f'use time: {end - start:.2f}s for generate data')
