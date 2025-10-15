@@ -10,7 +10,7 @@ Across heterogeneous constraints (arithmetic, structural, and even combined) and
 
 ## Environment installation
 
-Our code was built on [ConStruct](https://github.com/manuelmlmadeira/ConStruct), [Prodigy](https://github.com/prodigy-diffusion/code) and [LayerDAG](https://github.com/Graph-COM/LayerDAG), please refer to the sub folder or the targeted links to install the corresponding environment.
+Our code was built on [ConStruct](https://github.com/manuelmlmadeira/ConStruct) and [LayerDAG](https://github.com/Graph-COM/LayerDAG), please refer to the sub folder or the targeted links to install the corresponding environment.
 
 Specifically, this code was tested with PyTorch 2.2.0, cuda 12.1, torch_geometrics 2.3.1, Python 3.9 and Ubuntu 22.04. We provide the following environment installation commands and the environment can be installed easily.
 
@@ -30,12 +30,6 @@ pip install -r requirements.txt
 ## Run the code
 
 NSPSG is a plug-and-play framework, so one can easily run our code based on these corresponding links aforementioned. We provide a fast version to run the experiment:
-
-### Prodigy
-- We use Prodigy to evaluate NSPSG for Arithmetic Constraints. First enter the folder by running ```cd Prodigy``` 
-- To train the diffusion model and obtain the generated samples: ```python prodigy.py --model {model_name} --dataset {dataset_name} --constraint {path_to_constraint_config} --method {path_to_method_config}```
-- Notably, we use the same constraints (Edge Count, Triangle Count, Degree) as Prodigy and this can be flexibly specified in the `constraint.yaml` file, following Prodigy
-- To evaluate the performance: ```python evaluate.py --model {model_name} --dataset {dataset_name} --constraint constraint --method method```
 
 ### Construct
 - We use Construct to evaluate NSPSG for Structural Constraints and Combined Constraints. First enter the folder by running ```cd Construct``` 
