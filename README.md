@@ -36,7 +36,9 @@ NSPSG is a plug-and-play framework, so it can be easily run our code based on th
 - The constraints can be set through `configs/`. Notably, we suggest using 'marginal' in `configs/model/discrete.yaml` for SMT projection
 - To train the diffusion model: ```python3 main.py``` and set train to True in `configs/model/discrete.yaml`
 - To test the diffusion model: ```python3 main.py +experiment=<dataset_name> general.test_only=<path>``` and set train to False in `configs/model/discrete.yaml`
-- Below are two visualizations depicting valid TLS samples: ![TLS Samples](figs/tls.png)
+- Below are two visualizations depicting valid TLS samples: 
+
+![TLS Samples](figs/tls.png)
 
 ### LayerDAG
 - We use LayerDAG to evaluate NSPSG for Non-Linear Arithmetic Constraints. First enter the folder by running ```cd LayerDAG``` 
