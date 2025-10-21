@@ -29,7 +29,7 @@ pip install -r requirements.txt
 
 ## Run the code
 
-NSPSG is a plug-and-play framework, so one can easily run our code based on these corresponding links aforementioned. We provide a fast version to run the experiment:
+NSPSG is a plug-and-play framework, so it can be easily run our code based on these corresponding links aforementioned. We provide a fast version to run the experiment:
 
 ### Construct
 - We use Construct to evaluate NSPSG for Structural Constraints and Combined Constraints. First enter the folder by running ```cd Construct``` 
@@ -40,7 +40,7 @@ NSPSG is a plug-and-play framework, so one can easily run our code based on thes
 
 ### LayerDAG
 - We use LayerDAG to evaluate NSPSG for Non-Linear Arithmetic Constraints. First enter the folder by running ```cd LayerDAG``` 
-- First generate the training data using z3 solver(we separate this part from the sampling process for convenience): ```python generate_smt_data.py --rho rho --iter iter```, where rho is in {0.0, 0.5, 1.0} and iter can be used to control the amount of training data. We suggest set iter to 10.
+- First generate the training data using z3 solver (we separate this part from the sampling process for convenience): ```python generate_smt_data.py --rho rho --iter iter```, where rho is in {0.0, 0.5, 1.0} and iter can be used to control the amount of training data. We suggest set iter to 10.
 - To train the auto-regressive neural corrector: ```python train_smt_ar.py --rho rho```
 - To train the diffusion model: ```python train.py --rho rho```
 - To test the diffusion model without projection: ```python sample.py --model_path <path> --rho rho```
