@@ -1,4 +1,4 @@
-# SMT Integrated Diffusion: Projected Sampling for Hard Constrained Graph Generation
+# Constrained Graph Generation with Discrete-Projection Diffusion
 
 ## Overview
 
