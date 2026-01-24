@@ -1,4 +1,4 @@
-# Guaranteeing Hard Constraints in Diffusion-Based Graph Generation
+# SMT Integrated Diffusion: Projected Sampling for Hard Constrained Graph Generation
 
 ## Overview
 
