@@ -1,4 +1,4 @@
-# Constrained Graph Generation with Discrete-Projection Diffusion
+# Hard-Constrained Graph Generation with Discrete-Projection Diffusion
 
 ## Overview
 
